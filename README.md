@@ -23,7 +23,7 @@ song.wav  ──►  [1] AI stem separation  ──►  song_drums.wav (+ vocals
 
 ```bash
 sudo apt install ffmpeg python3-venv
-git clone https://github.com/<you>/drumscribe && cd drumscribe
+git clone https://github.com/Binamraaa/DrumScribe && cd drumscribe
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .            # CPU
 pip install -e ".[gpu]"     # NVIDIA GPU (much faster separation)
