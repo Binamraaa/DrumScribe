@@ -1,0 +1,9 @@
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+drumscribe_out/
+test_audio/
+test_out/
+*.wav
+*.mid

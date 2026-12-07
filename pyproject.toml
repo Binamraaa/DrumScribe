@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drumscribe"
+version = "0.1.0"
+description = "Extract the drums from a mixed song and transcribe them to MIDI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "torch",
+  "numpy",
+  "librosa",
+  "pretty_midi",
+  "audioread",
+  "audio-separator[cpu]",
+  "adtof-pytorch @ git+https://github.com/xavriley/ADTOF-pytorch",
+]
+
+[project.optional-dependencies]
+gpu = ["audio-separator[gpu]"]
+
+[project.scripts]
+drumscribe = "drumscribe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
